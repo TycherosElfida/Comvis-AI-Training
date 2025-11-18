@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model Files
+*.pth
+
+# Image Files
+*.png
+
+catatan.txt
